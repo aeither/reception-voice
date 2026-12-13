@@ -1,0 +1,16 @@
+{
+  "name": "reception-voice",
+  "version": "1.0.0",
+  "description": "Multilingual AI voice receptionist for small spas powered by Twilio ConversationRelay and Reception.",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "start": "bun src/server.mjs",
+    "test": "bun test",
+    "eval": "bun scripts/evals.mjs",
+    "bench": "bun scripts/bench.mjs"
+  },
+  "dependencies": {
+    "twilio": "^5.11.1"
+  }
+}
